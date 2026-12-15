@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="profile-card.svg" width="100%" alt="Kenath07 terminal profile card" />
+  <img src="profile-card.png" width="100%" alt="Kenath07 terminal profile card" />
 </div>
 
 # Hi, I'm J. Kenath 👋
