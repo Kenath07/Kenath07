@@ -1,3 +1,7 @@
+<div align="center">
+  <img src="assets/profile-card.svg" width="100%" alt="Kenath07 terminal profile card" />
+</div>
+
 # Hi, I'm J. Kenath 👋
 
 > Full Stack Developer in training | Building with Frontend & Backend Technologies | Open to opportunities
@@ -13,7 +17,7 @@ My goal is to build real-world applications and land my first developer role by 
 - 🎓 Education: Year 2 Semester 2 Undergraduate Software Engineering Student @ SLIIT
 - 📫 Reach me at: kenathkenady@gmail.com
 
-## �️ Tech Stack
+## 🛠️ Tech Stack
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
